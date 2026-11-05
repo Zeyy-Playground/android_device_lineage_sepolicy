@@ -20,6 +20,11 @@ ro.lineage.build.version               u:object_r:custom_version_prop:s0
 ro.lineage.releasetype                 u:object_r:custom_version_prop:s0
 ro.lineage.device                      u:object_r:custom_version_prop:s0
 
+# Play Integrity staging props and the DroidGuard overrides built from them
+persist.sys.pif.                       u:object_r:pif_prop:s0
+ro.appcompat_override.                 u:object_r:pif_prop:s0
+sys.pif.overrides                      u:object_r:pif_prop:s0 exact
+
 # Display
 ro.bootanim.set_orientation_logical_0  u:object_r:surfaceflinger_prop:s0 exact enum ORIENTATION_0 ORIENTATION_90 ORIENTATION_180 ORIENTATION_270
 
